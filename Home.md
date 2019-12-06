@@ -1,6 +1,6 @@
 # SynchroniCity Mindmap Documentation 
 
-[![issues](https://img.shields.io/github/issues/FutureCitiesCatapult/SynchroniCity-Mindmap)
+![issues](https://img.shields.io/github/issues/FutureCitiesCatapult/SynchroniCity-Mindmap)
 ![forks](https://img.shields.io/github/forks/FutureCitiesCatapult/SynchroniCity-Mindmap)
 
 This wiki contains documentation relating to both the backend (contained in this repo) and the accompanying frontend, hosted [here](https://futurecitiescatapult.github.io/SynchroniCity-Mindmap/). 
