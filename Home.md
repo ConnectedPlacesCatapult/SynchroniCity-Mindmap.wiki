@@ -3,7 +3,7 @@
 ![issues](https://img.shields.io/github/issues/FutureCitiesCatapult/SynchroniCity-Mindmap)
 ![forks](https://img.shields.io/github/forks/FutureCitiesCatapult/SynchroniCity-Mindmap)
 
-This wiki contains documentation relating to both the backend (contained in this repo) and the accompanying frontend, hosted [here](https://futurecitiescatapult.github.io/SynchroniCity-Mindmap/). 
+This wiki contains documentation relating to both the frontend (contained in this repo), the accompanying access to the google spreadsheet storing the data, and instructions on github pages hosting [here](https://futurecitiescatapult.github.io/SynchroniCity-Mindmap/). 
 
 ## Quick navigation
 
