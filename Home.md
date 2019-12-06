@@ -1,6 +1,6 @@
 # SynchroniCity Mindmap Documentation 
 
-[![frontend](https://img.shields.io/badge/insights--plus-backend-informational?style=flat-square)](https://github.com/FutureCitiesCatapult/insights-plus-api)[![frontend](https://img.shields.io/badge/insights--plus-frontend-brightgreen?style=flat-square)](https://github.com/FutureCitiesCatapult/insights-plus-visualisation)
+[![frontend](https://img.shields.io/badge/insights--plus-frontend-brightgreen?style=flat-square)](https://github.com/FutureCitiesCatapult/insights-plus-visualisation)
 ![coverage](https://img.shields.io/badge/coverage-80%25-yellowgreen?style=flat-square)
 
 This wiki contains documentation relating to both the backend (contained in this repo) and the accompanying frontend, hosted [here](https://futurecitiescatapult.github.io/SynchroniCity-Mindmap/). 
