@@ -17,7 +17,7 @@ The datastore is organised as follows
 * **abstract** - The abstract of the standard
 * **date_published** - The date of publication of the standard
 * **tag0** - The primary tag of the standard. This is selected from a dropdown menu which is restricted by the predetermined 'category tree'
-* **tag1**, **tag2**, ..., **tag7** - The remaining seven tags are not restricted, these are the chosen to be the most useful tags or categories as possible. As many or as few tags can be entered as needed. More tag columns can be added if required, as long as they are named 'tag _'. These are referred to as _subtags_
+* **tag1**, **tag2**, ..., **tag7** - The remaining seven tags are not restricted, these are the chosen to be the most useful tags or categories as possible. As many or as few tags can be entered as needed. More tag columns can be added if required, as long as they are named 'tag_'. **N.B.** This is hardcoded and must be carefully adhered to for successful further development. These are referred to as _subtags_
 * **organisation** - The name of the organisation that produced the standard
 * **type** - Type of standard (deprecated)
 * **ICS** - International Classification for Standards code
