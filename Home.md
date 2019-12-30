@@ -7,7 +7,7 @@ This wiki contains documentation relating to both the frontend (contained in thi
 
 ## Quick navigation
 
-| About SynchroniCity Mindmap             | Set Up              | Google Sheets         | Frontend                  |
+| About SynchroniCity Standards Library             | Set Up              | Google Sheets         | Frontend                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
-| [About SynchroniCity Mindmap](About-Synchronicity) | [Set Up Guide ](Getting-Started)       | [Google Sheet Documentation](Google-Sheet-Documentation) | [Front End Documentation](Frontend-Documentation)|
+| [About SynchroniCity Standards Library](About-Synchronicity-Standards-Library) | [Set Up Guide ](Getting-Started)       | [Google Sheet Documentation](Google-Sheet-Documentation) | [Front End Documentation](Frontend-Documentation)|
 | Introducing SynchroniCity - what it does and user journeys| How to run this repo and the accompanying front end | Google Spreadsheets documentation | Detailed front end documentation on how to run and extend the front end |
