@@ -22,6 +22,13 @@ The datastore is organised as follows
 * **type** - Type of standard (deprecated)
 * **ICS** - International Classification for Standards code
 
+### Category Tree
+
+The category tree is in development. Currently, it has one layer which is
+
+| Smart City Governance | Data Management & AI | Citizen Centric Services | Smart City ICT | Internet of Things | MIMs | Environment | Mobility | Utilities | Buildings | Health | Public Realm |
+|-----------------------|----------------------|--------------------------|----------------|--------------------|------|-------------|----------|-----------|-----------|--------|--------------|
+
 ## Data Import
 
 The data import code can be found in `src/api/spreadsheet.js`.
