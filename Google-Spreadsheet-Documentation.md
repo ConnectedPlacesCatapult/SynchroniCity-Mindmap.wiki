@@ -55,4 +55,4 @@ url: "https://shop.bsigroup.com/forms/PASs/PAS-212-2016-download/}
 
 * `filteredStandards` is an array containing standard objects filtered by a tag0. This array is also returned by the `getTags` function.
 
-* `filteredSubStandards` is an array containing standard objects filtered by a subtag. This array is returned by the function `getFilteredSubStandards`, that takes the arguments `filteredStandards`, `array`, and `arraySelector`, where `array` is an array of subtags and `arraySelector` is the selected subtag.
+* `filteredSubStandards` is an array containing standard objects filtered by a subtag. This array is returned by the function `getFilteredSubStandards`, that takes the arguments `filteredStandards`, `array`, and `arraySelector`, where `array` is an array of subtags and `arraySelector` is a string denoting the selected subtag.
