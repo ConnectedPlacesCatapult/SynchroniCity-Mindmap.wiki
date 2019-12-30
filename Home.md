@@ -1,4 +1,4 @@
-![](./)# SynchroniCity Mindmap Documentation 
+![](./) SynchroniCity Standards Library Documentation 
 
 ![issues](https://img.shields.io/github/issues/FutureCitiesCatapult/SynchroniCity-Mindmap)
 ![forks](https://img.shields.io/github/forks/FutureCitiesCatapult/SynchroniCity-Mindmap)
