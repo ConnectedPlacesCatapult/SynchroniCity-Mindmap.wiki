@@ -9,7 +9,7 @@ The _pseudo-backend_ for this tool uses [Tabletop.js](https://github.com/jsoma/t
 The datastore is organised as follows
 
 | serial | url | title_full | abstract | date_published | tag0 | tag1 | tag2 | tag3 | tag4 | tag5 | tag6 | tag7 | organisation | type | ICS |
-|------|--------|-----|------------|----------|----------------|------|------|------|------|------|------|------|------|--------------|------|-----|
+|--------|-----|------------|----------|----------------|------|------|------|------|------|------|------|------|--------------|------|-----|
 
 * **serial** - The serial code of the standard
 * **url** - The url to the standard webpage
