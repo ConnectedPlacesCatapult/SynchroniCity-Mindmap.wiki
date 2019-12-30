@@ -10,7 +10,7 @@ The data import code can be found in `src/api/spreadsheet.js`.
 
 There are five key variables:
 * `rows` is an array of JSON objects containing each row of the spreadsheet. For example the first entry of `rows` may be:
-```json
+```javascript
 ICS: "35.080, 35.240.01"
 abstract: "HyperCat Specification: This PAS specifies a protocol whereby any compliant software client can automatically discover data that is stored within any compliant software server, without either the client or server having to be written to have been explicitly compatible with each other."
 date_published: "30/11/2017"
