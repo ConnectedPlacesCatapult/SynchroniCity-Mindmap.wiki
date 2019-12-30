@@ -8,9 +8,19 @@ The _pseudo-backend_ for this tool uses [Tabletop.js](https://github.com/jsoma/t
 
 The datastore is organised as follows
 
-| Name        | serial                          | url                             | title_full                     | abstract                     | date_published                          | tag0                                                                                                                            | tag1                                                                                                                                                                                                                                                  | tag2 | tag3 | tag4 | tag5 | tag6 | tag7 | organisation                                            | type                          | ICS                                             |
-|-------------|---------------------------------|---------------------------------|--------------------------------|------------------------------|-----------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|------|------|------|------|------|---------------------------------------------------------|-------------------------------|-------------------------------------------------|
-| Description | The serial code of the standard | The url to the standard webpage | The full title of the standard | The abstract of the standard | The date of publication of the standard | The primary tag of the standard. This is selected from a dropdown menu which is restricted by the predetermined 'category tree' | The remaining seven tags are not restricted, these are the chosen to be the most useful tags or categories as possible. As many or as few tags can be entered as needed. More tag columns can be added if required, as long as they are named 'tag _' | ...  | ...  | ...  | ...  | ...  | ...  | The name of the organisation that produced the standard | Type of standard (deprecated) | International Classification for Standards code |
+| Name | serial | url | title_full | abstract | date_published | tag0 | tag1 | tag2 | tag3 | tag4 | tag5 | tag6 | tag7 | organisation | type | ICS |
+|------|--------|-----|------------|----------|----------------|------|------|------|------|------|------|------|------|--------------|------|-----|
+
+* serial - The serial code of the standard
+* url - The url to the standard webpage
+* title_full - The full title of the standard
+* abstract - The abstract of the standard
+* date_published - The date of publication of the standard
+* tag0 - The primary tag of the standard. This is selected from a dropdown menu which is restricted by the predetermined 'category tree'
+* tag1, tag2, ..., tag7 - The remaining seven tags are not restricted, these are the chosen to be the most useful tags or categories as possible. As many or as few tags can be entered as needed. More tag columns can be added if required, as long as they are named 'tag _'
+* organisation - The name of the organisation that produced the standard
+* type - Type of standard (deprecated)
+* ICS - International Classification for Standards code
 
 ## Data Import
 
