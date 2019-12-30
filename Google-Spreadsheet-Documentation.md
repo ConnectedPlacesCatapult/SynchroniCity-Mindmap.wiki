@@ -46,7 +46,7 @@ tag6: ""
 tag7: ""
 title_full: "PAS 212:2016 Automatic resource discovery for the Internet of Things"
 type: "Specification"
-url: "https://shop.bsigroup.com/forms/PASs/PAS-212-2016-download/
+url: "https://shop.bsigroup.com/forms/PASs/PAS-212-2016-download/"
 ICS: "35.080, 35.240.01"
 }
 ```
