@@ -24,10 +24,12 @@ The datastore is organised as follows
 
 ### Category Tree
 
-The category tree is in development. Currently, it has one layer which is
+The category tree is in development. Currently, it has one layer
 
 | Smart City Governance | Data Management & AI | Citizen Centric Services | Smart City ICT | Internet of Things | MIMs | Environment | Mobility | Utilities | Buildings | Health | Public Realm |
 |-----------------------|----------------------|--------------------------|----------------|--------------------|------|-------------|----------|-----------|-----------|--------|--------------|
+
+The current structure necessitates one primary tag (determined by the category tree) and multiple subtags (created as required). This system retains some structure in the categorisation to allow easier navigation, whilst leaving some openness in the tagging to allow for a flexible and evolving description of the standards.
 
 ## Data Import
 
