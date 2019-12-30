@@ -8,19 +8,19 @@ The _pseudo-backend_ for this tool uses [Tabletop.js](https://github.com/jsoma/t
 
 The datastore is organised as follows
 
-| Name | serial | url | title_full | abstract | date_published | tag0 | tag1 | tag2 | tag3 | tag4 | tag5 | tag6 | tag7 | organisation | type | ICS |
+| serial | url | title_full | abstract | date_published | tag0 | tag1 | tag2 | tag3 | tag4 | tag5 | tag6 | tag7 | organisation | type | ICS |
 |------|--------|-----|------------|----------|----------------|------|------|------|------|------|------|------|------|--------------|------|-----|
 
-* serial - The serial code of the standard
-* url - The url to the standard webpage
-* title_full - The full title of the standard
-* abstract - The abstract of the standard
-* date_published - The date of publication of the standard
-* tag0 - The primary tag of the standard. This is selected from a dropdown menu which is restricted by the predetermined 'category tree'
-* tag1, tag2, ..., tag7 - The remaining seven tags are not restricted, these are the chosen to be the most useful tags or categories as possible. As many or as few tags can be entered as needed. More tag columns can be added if required, as long as they are named 'tag _'
-* organisation - The name of the organisation that produced the standard
-* type - Type of standard (deprecated)
-* ICS - International Classification for Standards code
+* **serial** - The serial code of the standard
+* **url** - The url to the standard webpage
+* **title_full** - The full title of the standard
+* **abstract** - The abstract of the standard
+* **date_published** - The date of publication of the standard
+* **tag0** - The primary tag of the standard. This is selected from a dropdown menu which is restricted by the predetermined 'category tree'
+* **tag1**, **tag2**, ..., **tag7** - The remaining seven tags are not restricted, these are the chosen to be the most useful tags or categories as possible. As many or as few tags can be entered as needed. More tag columns can be added if required, as long as they are named 'tag _'. These are referred to as _subtags_
+* **organisation** - The name of the organisation that produced the standard
+* **type** - Type of standard (deprecated)
+* **ICS** - International Classification for Standards code
 
 ## Data Import
 
@@ -28,7 +28,8 @@ The data import code can be found in `src/api/spreadsheet.js`.
 
 There are five key variables to note
 
-* `rows` is an array of JSON objects containing each row of the spreadsheet. For example the first entry of `rows` may be:
+* `rows` is an array of JSON objects containing each row of the spreadsheet. Each row is herein referred to as a _standard object_. For example, an standard object in `rows` may be
+
 ```javascript
 {ICS: "35.080, 35.240.01"
 abstract: "HyperCat Specification: This PAS specifies a protocol whereby any compliant software client can automatically discover data that is stored within any compliant software server, without either the client or server having to be written to have been explicitly compatible with each other."
@@ -48,7 +49,10 @@ type: "Specification"
 url: "https://shop.bsigroup.com/forms/PASs/PAS-212-2016-download/}
 ```
 
-* `tag0Unique` 
-export let tagAllUnique;
-export let filteredStandards = [];
-export let filteredSubStandards=[];
+* `tag0Unique` is an array containing all unique tag0 values.
+
+* `tagAllUnique` is an array containing all unique subtags (tag1, tag2, ..., tag7) filtered by a tag0. This array is returned by the `getTags` function, that takes the arguments `rows` and a string specifying which tag0 to filter by.
+
+* `filteredStandards` is an array containing standard objects filtered by a tag0. This array is also returned by the `getTags` function.
+
+* `filteredSubStandards` is an array containing standard objects filtered by a subtag. This array is returned by the function `getFilteredSubStandards`, that takes the arguments `filteredStandards`, `array`, and `arraySelector`, where `array` is an array of subtags and `arraySelector` is the selected subtag.
