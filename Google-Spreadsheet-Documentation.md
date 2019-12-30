@@ -10,7 +10,8 @@ The data import code can be found in `src/api/spreadsheet.js`.
 
 There are five key variables:
 * `rows` is an array of JSON objects containing each row of the spreadsheet. For example the first entry of `rows` may be:
-`ICS: "35.080, 35.240.01"
+```json
+ICS: "35.080, 35.240.01"
 abstract: "HyperCat Specification: This PAS specifies a protocol whereby any compliant software client can automatically discover data that is stored within any compliant software server, without either the client or server having to be written to have been explicitly compatible with each other."
 date_published: "30/11/2017"
 organisation: "BSI"
@@ -25,7 +26,8 @@ tag6: ""
 tag7: ""
 title_full: "PAS 212:2016 Automatic resource discovery for the Internet of Things"
 type: "Specification"
-url: "https://shop.bsigroup.com/forms/PASs/PAS-212-2016-download/?`
+url: "https://shop.bsigroup.com/forms/PASs/PAS-212-2016-download/?
+```
 
 export let tag0Unique;
 export let tagAllUnique;
